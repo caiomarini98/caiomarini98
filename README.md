@@ -45,10 +45,8 @@ Pursuing a specialization in Data Engineering & Big Data at Poli-USP.
 ![Bedrock](https://img.shields.io/badge/Amazon_Bedrock-01A88D?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Textract](https://img.shields.io/badge/Textract-01A88D?style=for-the-badge&logo=amazonaws&logoColor=white)
 
-### Frontend & DevOps
+### DevOps
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
