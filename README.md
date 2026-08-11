@@ -4,7 +4,7 @@
 
 ## About Me
 
-Cloud Architect and Data Engineer with 6 AWS certifications, currently leading pre-sales and architecture projects at dataRain Consulting. I design and build serverless solutions, data pipelines, and AI-powered applications on AWS.
+Cloud Architect and Data Engineer with 7 AWS certifications, currently leading pre-sales and architecture projects at dataRain Consulting. I design and build serverless solutions, data pipelines, and AI-powered applications on AWS.
 
 Pursuing a specialization in Data Engineering & Big Data at Poli-USP.
 
@@ -14,6 +14,7 @@ Pursuing a specialization in Data Engineering & Big Data at Poli-USP.
 
 ![AWS SAP](https://img.shields.io/badge/Solutions_Architect_Professional-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![AWS Security](https://img.shields.io/badge/Security_Specialty-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![AWS DEA](https://img.shields.io/badge/Data_Engineer_Associate-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![AWS SAA](https://img.shields.io/badge/Solutions_Architect_Associate-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![AWS Dev](https://img.shields.io/badge/Developer_Associate-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![AWS AI](https://img.shields.io/badge/AI_Practitioner-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
